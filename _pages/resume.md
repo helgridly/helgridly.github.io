@@ -42,9 +42,9 @@ Leadership and org:
 ---
 
 ### Sabbatical
-**04.2021 - present**
+**04.2021 - 05.2022**
 
-Extended period of time off to decompress and reset. (Best decision I've ever made!)
+Time to decompress and reset. (Best decision I've ever made!)
 
 ---
 
