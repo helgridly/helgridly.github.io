@@ -5,7 +5,37 @@ hidetitle: true
 permalink: /resume/
 ---
 
+Engineering leader with 12+ years across regulated environments (genomics, biosecurity, clinical data), most recently managing platform and product teams at an early-stage biotech. Returning from a career break; comfortable operating as a hands-on architect, individual contributor, or player-coach as required.
+
 # Employment
+
+### Meaning-seeking
+**06.2024 - present**
+
+Realized I needed to move back to a big city, deliberated London vs. NYC, chose NYC. Built an ecstatic dance practice, travelled internationally taking dance workshops, taught myself to DJ, supported my friends going through a divorce. A welcome break from tech world but one thing you don't get with dance hippies is intellectual rigor.
+
+### Senior Software Engineering Manager, Ginkgo Biosecurity
+**05.2022 - 06.2024**
+
+Ginkgo Biosecurity pivoted from COVID testing to schools with data reporting to CDC, to pathogen surveillance, primarily aircraft wastewater testing. Managed two teams sequentially (Analytics Platform, 3 reports; Testing Platform, up to 6\) in a \~25-person eng org. Remit spanned data ingestion/replication, data delivery, bioinformatics workflows, and the company-wide sample / lab integration / portal app.
+
+Tech: Tableau, Apache Superset, Immuta, Snowflake, Airbyte, dbt, Nextflow, AWS, Flask / React
+
+Technical and product:
+
+* **Built data platform out of an ad-hoc ETL codebase**: replication through calling application APIs(\!) →AWS DMS into Snowflake w/ materialized views → analytics team writes dbt  
+* **Transitioned bioinformatics workflow stack** from self-hosted Nextflow on ECS to third-party BFX platform  
+* **Led bioinformatics pipeline platform evaluation**: recommendation was ultimately adopted  
+* **Product discovery for greenfield sample tracking system**: interviewed stakeholders, mapped full sample lifecycle: collection, logistics, lab, and data teams; built requirements to replace manual spreadsheet workflows  
+* **Cut \$30k/year in infrastructure spend**: auto-provisioned review environments with no teardown  
+* **Technical due diligence for an acquisition**: assessed a target's codebase and docs as part of a deal that closed
+
+Leadership and org:
+
+* **Drove team's first roadmap**: led strategy sessions with director- and VP-level, created project structure / capacity tracking, team updates  
+* **Process building:** built culture of design docs, review, scoping, and planning work by capacity; emergency reprioritization process; clear roles and responsibilities. Visible uptick in morale expressed at retro  
+* **Grew two reports into EMs**: each took over my team as I moved on, both formal internal promotions  
+* **Co-designed and ran hiring process** across both tenures; \~20–30 interviews over two years, including two search cycles for an analytics director role
 
 ### Sabbatical
 **04.2021 - present**

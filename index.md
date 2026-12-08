@@ -5,7 +5,7 @@ title: Home
 permalink: /
 ---
 
-<img style="float:left; padding-right:10px" src="images/butterfly_face.jpg" width="240">
+<img style="float:left; padding-right:10px" src="images/scarf.jpg" width="240">
 
 # Hi! I'm Hussein.
 
