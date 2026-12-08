@@ -14,6 +14,12 @@ Engineering leader with 12+ years across regulated environments (genomics, biose
 
 Realized I needed to move back to a big city, deliberated London vs. NYC, chose NYC. Built an ecstatic dance practice, travelled internationally taking dance workshops, taught myself to DJ, supported my friends going through a divorce. A welcome break from tech world but one thing you don't get with dance hippies is intellectual rigor.
 
+AI-assisted projects (on a $20/mo subscription):
+* [zer0.social](https://zer0.social), a Twitter-like journalling platform with all data encrypted client-side. Fully serverless, costs $0.06/month
+* Trained a model to categorize and tag songs in my DJ collection according to my personal tag ontology (partial success, insufficient data for low-occurrence tags)
+* Android app to assist tagging tracks while on the subway
+* Decompiled and byte-edited DJ software executable to fix lingering bugs
+
 ---
 
 ### Senior Software Engineering Manager, Ginkgo Biosecurity
