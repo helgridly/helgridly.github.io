@@ -14,6 +14,8 @@ Engineering leader with 12+ years across regulated environments (genomics, biose
 
 Realized I needed to move back to a big city, deliberated London vs. NYC, chose NYC. Built an ecstatic dance practice, travelled internationally taking dance workshops, taught myself to DJ, supported my friends going through a divorce. A welcome break from tech world but one thing you don't get with dance hippies is intellectual rigor.
 
+---
+
 ### Senior Software Engineering Manager, Ginkgo Biosecurity
 **05.2022 - 06.2024**
 
@@ -36,6 +38,8 @@ Leadership and org:
 * **Process building:** built culture of design docs, review, scoping, and planning work by capacity; emergency reprioritization process; clear roles and responsibilities. Visible uptick in morale expressed at retro  
 * **Grew two reports into EMs**: each took over my team as I moved on, both formal internal promotions  
 * **Co-designed and ran hiring process** across both tenures; \~20–30 interviews over two years, including two search cycles for an analytics director role
+
+---
 
 ### Sabbatical
 **04.2021 - present**
